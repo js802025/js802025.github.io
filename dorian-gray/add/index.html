@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join me on Dorian Gray</title>
+  <meta name="description" content="Watch my portrait rot in real time. Add me with my code on Dorian Gray.">
+  <meta name="theme-color" content="#090a09">
+  <meta property="og:title" content="Watch my portrait rot">
+  <meta property="og:description" content="Watch my portrait rot in real time. Add me with my code on Dorian Gray.">
+  <meta property="og:image" content="https://jackadee.com/dorian-gray/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="apple-itunes-app" content="app-id=6838549322">
+  <link rel="icon" href="../icon-512.png">
+  <link rel="apple-touch-icon" href="../icon-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <a class="brand" href="../"><img src="../icon-512.png" alt="">Dorian Gray</a>
+
+  <img class="emblem" src="../emblem.png" alt="">
+  <h1 class="gothic center">You've been invited</h1>
+  <p class="lede center">Someone wants you to watch their portrait rot.</p>
+  <div class="center" id="codebox" hidden>
+    <h2>Their code</h2>
+    <div class="code" id="code"></div>
+  </div>
+  <div class="buttons">
+    <a class="btn primary" id="open" href="doriangray://gallery">Open in Dorian Gray</a>
+    <a class="btn secondary" href="https://apps.apple.com/app/id6838549322">Get the app</a>
+  </div>
+  <ol class="steps">
+    <li>Install Dorian Gray and paint your portrait.</li>
+    <li>Come back and tap <em>Open in Dorian Gray</em>, or open the Gallery and type the code.</li>
+    <li>Their portrait hangs beside yours, and yours beside theirs.</li>
+  </ol>
+  <script>
+    (function () {
+      var c = (new URLSearchParams(location.search).get("c") || "").replace(/[^A-Za-z0-9]/g, "").toUpperCase().slice(0, 12);
+      if (!c) return;
+      document.getElementById("code").textContent = c;
+      document.getElementById("codebox").hidden = false;
+      document.getElementById("open").href = "doriangray://add/" + c;
+      document.title = "Add " + c + " on Dorian Gray";
+    })();
+  </script>
+
+  <footer>
+    <a href="../">Dorian Gray</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="../support/">Support</a>
+    <span>© 2026 Jack Adee</span>
+  </footer>
+</main>
+</body>
+</html>

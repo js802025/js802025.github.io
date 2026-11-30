@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JNZ532343S.com.js802025.doriangray"],
+        "components": [
+          { "/": "/dorian-gray/add/*", "comment": "Friend invites: /dorian-gray/add/?c=CODE" }
+        ]
+      }
+    ]
+  }
+}
